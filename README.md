@@ -1,0 +1,2 @@
+# Dhanuss_3011_Real-Time-Vehicle-Speed-Estimation-and-Traffic-Counting-using-YOLO-and-Supervision
+Real-time vehicle speed estimation and traffic counting using YOLO and Supervision involves detecting vehicles in video streams, tracking their movement across frames, and calculating speed based on distance and time. The system also counts vehicles, enabling efficient traffic monitoring, congestion analysis, and smart city management applications.
